@@ -10,6 +10,7 @@
             print("smaller than five")
     
     在`if`和`else`语句中我们使用 ***if，elif,else***
+    `if`和`if not`可以灵活使用
 
 3. 条件语句中的`try & except`模式
 **我们知道某一段代码可能出现问题但并不想让程序因为出现这个问题就中断就可使用该结构，当`try`中部分出现问题后将运行备用方案`except`中的内容**
